@@ -1,0 +1,7 @@
+Please update @cancel-or-modify-your-order.html according to the content within @HELP_ How to Cancel Your Order.docx . 
+
+
+
+Please update @discount-offers.html according to content within @HELP_ Discounts + Offers.docx .
+
+Please update @bulk-delivery.html according to content within @HELP_ Bulk Delivery.docx .
